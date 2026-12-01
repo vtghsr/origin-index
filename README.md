@@ -58,7 +58,7 @@ python3 scripts/select_adaptive_cost.py samples/BOOKS.dat \
   --summary-bucket-mib 64 \
   --summary-total-mib 256 \
   --layout-json output/memory-model/layout-server.json \
-  --output output/selection-book-structured-adaptive1130.json
+  --output output/selection-book.json
 ```
 
 The selector uses dataset statistics and the specified query extent; it does
